@@ -2,6 +2,10 @@
 
 - 🌱 I’m currently learning to have fun with computing
 
+   <img width="540" height="675" alt="giphy" src="https://github.com/user-attachments/assets/9a581851-3662-4d81-9fcf-f830a9a2519b" />
+
+
+
 <!--
 **camilacristane/camilacristane** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
